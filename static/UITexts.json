@@ -36,7 +36,8 @@
     "notification.hotel.event.linkTitle": "Gehe zu: %ROOMNAME%",
     "notification.hotel.event.linkUrl": "event:navigator/goto/%ROOMID%",
     "extendedprofile.created": "Erstellt:",
-    "extendedprofile.last.login": "Letzter Login:",
+    "extendedprofile.last.login": "Zuletzt online:",
+    "extendedprofile.last.login.online": "Online",
     "extendedprofile.achievementscore": "Aktivitätspunkte:",
     "extendedprofile.friends.count": "Freunde:",
     "widget.memenu.settings.title": "Einstellungen"
